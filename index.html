@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>E-Commerce Simulation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>E-Commerce Website Simulation</h1>
+
+<div class="container">
+
+    <!-- Vendor Panel -->
+    <div class="box">
+        <h2>Vendor Panel</h2>
+
+        <input id="title" placeholder="Product Title">
+        <input id="desc" placeholder="Description">
+        <input id="price" type="number" placeholder="Price">
+        <input id="category" placeholder="Category">
+        <input id="image" placeholder="Image URL">
+
+        <button onclick="addProduct()">Add Product</button>
+    </div>
+
+    <!-- Product List -->
+    <div class="box">
+        <h2>Products</h2>
+        <input id="search" placeholder="Search..." onkeyup="displayProducts()">
+        <div id="products"></div>
+    </div>
+
+    <!-- Cart -->
+    <div class="box">
+        <h2>Cart</h2>
+        <div id="cart"></div>
+        <button onclick="checkout()">Checkout</button>
+    </div>
+
+    <!-- Orders -->
+    <div class="box">
+        <h2>Order History</h2>
+        <div id="orders"></div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
